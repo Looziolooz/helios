@@ -39,3 +39,7 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Immagini originali del prompt MotionSites — asset di terzi, non vanno in produzione
+_assets-originali/
+.gstack/
